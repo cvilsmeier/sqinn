@@ -133,6 +133,10 @@ I give it away for free, so everybody can adjust it to his or her own needs.
 Changelog
 -------------------------------------------------------------------------------
 
+### v2.0.10
+
+- SQLite Version 3.55.0 (2026-12-07)
+
 ### v2.0.9
 
 - SQLite Version 3.54.1 (2026-10-16)
